@@ -1,51 +1,87 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>AcousticX Headphones</title>
-        <link rel="stylesheet" href="style.css">
-    </head>
-    <body>
-        <header class="navbar">
-            <div class="logo">AcousticX</div>
-            <nav>
-                <ul class="nav-links">
-                    <li><a href="#features">Features</a></li>
-                    <li><a href="#specs">Specs</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </nav>
-        </header>
-        <section class="hero">
-            <div class="hero-text">
-                <h1>Immerse Yourself In Sound</h1>
-                <p>Experience studio-quality audio everywhere you go. Up to 40 hours of battery life with active noise cancellation.</p>
-                <button class="cta-btn">Order Now</button>
-            </div>
-            <div class="hero-image">
-                <img src="headphone.jpg.jpg" alt="Wireless Headphones">
-            </div>
-        </section>
-        <section id="features" class="features-section">
-            <h2>Why Choose AcousticX?</h2>
-            <div class="featurs-grid">
-                <div class="feature-box">
-                    <h3>Pure Bass</h3>
-                    <p>Deep, punchy bass engineered for music lovers.</p>
-                </div>
-                <div class="feature-box">
-                    <h3>40h Battery</h3>
-                    <p>Charge once and listen for days without interruption.</p>
-                </div>
-                <div class="feature-box">
-                    <h3>Smart ANC</h3>
-                    <p>Block out environmental noise with a single click</p>
-                </div>
-            </div>
-        </section>
-        <footer>
-            <p>&copy; 2026 AcousticX. Built by Asia Batool</p>
-        </footer>
-    </body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Meet AcousticX, a headphone product landing page concept built with HTML and CSS.">
+  <meta name="theme-color" content="#f8f9fa">
+  <title>AcousticX | Headphone Landing Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="navbar">
+    <a class="logo" href="#" aria-label="AcousticX home">AcousticX<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#specs">Specs</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-text">
+        <p class="eyebrow">NEW SOUND. NEW PERSPECTIVE.</p>
+        <h1 id="hero-title">Immerse yourself in sound.</h1>
+        <p>Find your focus with rich audio, comfortable listening, and a design made to go wherever your music takes you.</p>
+        <a class="cta-btn" href="#specs">Explore the details</a>
+      </div>
+      <div class="hero-image">
+        <img src="headphone.jpg.jpg" alt="AcousticX wireless headphones product concept" width="450" height="390">
+      </div>
+    </section>
+
+    <section id="features" class="features-section" aria-labelledby="features-title">
+      <div class="section-heading">
+        <p class="eyebrow">MADE FOR YOUR EVERYDAY</p>
+        <h2 id="features-title">Sound that moves with you.</h2>
+        <p>Three ideas at the heart of the AcousticX concept.</p>
+      </div>
+      <div class="features-grid">
+        <article class="feature-box">
+          <span class="feature-number">01</span>
+          <h3>Pure Bass</h3>
+          <p>Deep, balanced sound designed to bring your favourite tracks to life.</p>
+        </article>
+        <article class="feature-box">
+          <span class="feature-number">02</span>
+          <h3>40-hour battery</h3>
+          <p>Spend more time listening and less time looking for a charger.</p>
+        </article>
+        <article class="feature-box">
+          <span class="feature-number">03</span>
+          <h3>Active noise cancellation</h3>
+          <p>Cut down surrounding noise and give your listening time more focus.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="specs" class="specs-section" aria-labelledby="specs-title">
+      <div class="specs-copy">
+        <p class="eyebrow">THE DETAILS</p>
+        <h2 id="specs-title">Simple by design.</h2>
+        <p>These are concept details used to present the AcousticX landing page design.</p>
+      </div>
+      <dl class="spec-list">
+        <div><dt>Battery life</dt><dd>Up to 40 hours</dd></div>
+        <div><dt>Audio profile</dt><dd>Rich, bass-focused sound</dd></div>
+        <div><dt>Noise control</dt><dd>Active noise cancellation</dd></div>
+        <div><dt>Product type</dt><dd>Wireless headphones</dd></div>
+      </dl>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer">
+    <div>
+      <a class="footer-logo" href="#">AcousticX<span>.</span></a>
+      <p>A headphone landing page concept by Asia Batool Memon.</p>
+    </div>
+    <a class="footer-link" href="https://www.linkedin.com/in/asia-batool-memon" target="_blank" rel="noopener noreferrer">Connect with the creator ↗</a>
+    <p class="copyright">&copy; 2026 AcousticX. Concept project.</p>
+  </footer>
+</body>
 </html>
