@@ -1,6 +1,6 @@
 # AcousticX — Headphone Product Landing Page
 
-A responsive, single-page headphone landing page built with **HTML and CSS**.
+A responsive, single-page headphone landing page concept built with **HTML5 and CSS3**.
 
 <p align="center">
   <a href="https://asiabatoolmemon.github.io/AcousticX/">
@@ -12,6 +12,8 @@ A responsive, single-page headphone landing page built with **HTML and CSS**.
   <a href="https://asiabatoolmemon.github.io/AcousticX/"><strong>View Live Website ↗</strong></a>
   &nbsp; · &nbsp;
   <a href="https://github.com/asiabatoolmemon/AcousticX"><strong>View Source Code</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://asiabatoolmemon.github.io/AcousticX/floating-artboards.html"><strong>View Floating Artboards</strong></a>
 </p>
 
 ---
@@ -22,17 +24,19 @@ AcousticX is a product-focused landing page concept for wireless headphones. I b
 
 ## Features
 
-- Product-focused hero section
-- Responsive layout using CSS Flexbox and media queries
-- Modern typography and visual hierarchy
-- Hover transitions for interactive elements
-- Mobile-friendly styling
+- Product-focused hero section and call to action
+- Feature cards and a product concept details section
+- Responsive layouts for desktop, tablet, and mobile screens
+- Semantic HTML landmarks and accessible navigation
+- Keyboard-visible focus styles and a skip-to-content link
+- Reduced-motion support
+- Lightweight implementation with no frameworks or build tools
 
 ## Built With
 
 - HTML5
 - CSS3
-- Flexbox
+- CSS Grid and Flexbox
 - Media queries
 
 ## Run Locally
@@ -44,23 +48,26 @@ AcousticX is a product-focused landing page concept for wireless headphones. I b
 
 No build tools or package installation are required.
 
-## What I Practised
-
-- Writing and organizing HTML
-- Building layouts with CSS
-- Using Flexbox for alignment
-- Making layouts adapt to different screen sizes
-- Improving visual consistency
-
 ## Project Files
 
-- `index.html` — page structure
-- `style.css` — layout and styling
-- `acousticx-preview.PNG` — project preview
-- `floating-artboards.html` — an additional visual presentation of the project
+| File | Purpose |
+| --- | --- |
+| `index.html` | Page structure and content |
+| `style.css` | Responsive layout and visual styling |
+| `headphone.jpg.jpg` | Main headphone image |
+| `acousticx-preview.PNG` | Repository preview image |
+| `floating-artboards.html` | Animated portfolio-style project cards |
+
+## What I Practised
+
+- Organizing content with semantic HTML
+- Building responsive layouts with CSS Grid and Flexbox
+- Using media queries for smaller screens
+- Creating hover and focus states
+- Improving accessibility and maintainability
 
 ---
 
-Created by **Asia Batool Memon**.
+**Created by Asia Batool Memon**
 
 *Learning by building, one project at a time.*
